@@ -1,0 +1,10 @@
+# Project-local ignores
+.venv/
+__pycache__/
+.pytest_cache/
+*.log
+data/
+models/
+model_dumps/
+.env
+.DS_Store
